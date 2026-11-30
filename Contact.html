@@ -1,0 +1,202 @@
+<!doctype html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>365 Capstone | Contact</title>
+	<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+<style>
+		@import url("webfonts/Minecrafter.Reg/stylesheet.css");
+	* {
+		margin: 0;
+		padding: 0;
+		box-sizing: border-box;
+	} body {
+		background: black;
+	} #page {
+        width: 100%;
+        max-width: 100%;
+		min-height: 1525px;
+		height: 1525px;
+        background: linear-gradient(0deg, black 20%, mediumpurple 100%);
+     } #textbox {
+        width: 100%;
+		max-width: 100%;
+		min-height: 1525px;
+		height: auto;
+        margin: 0 auto;
+        padding-bottom: 30px;
+		background: transparent;
+		display: grid;
+		grid-template-columns: repeat(3, 200px);
+		justify-content: center;
+		align-items: flex-start;
+		gap: 24px;
+	} #banner {
+        width: 1024px;
+    } h1 {
+        font: 36pt/1.4em "Minecrafter";
+		text-shadow: -3px -3px 0 #000,  
+         0px -3px 0 #000,  
+         3px -3px 0 #000,  
+         3px  0px 0 #000,  
+         3px  3px 0 #000,  
+         0px  3px 0 #000,  
+        -3px  3px 0 #000,  
+        -3px  0px 0 #000;
+        text-align: center;
+        margin: 54px 0 0 0;
+        color: white;
+    } img.float-left {
+        width: 300px;
+		float: left;
+        margin: 0 24px 0 0;
+        border: 1px solid darkgray;
+        box-shadow: 2px 3px 6px darkgray;
+    } ul {
+        width: 100%;
+        margin-top: -4px;
+    } li {
+        font: bold 12pt/2.5em Roboto;
+		color: white;
+        list-style: none;
+        float: left;
+        width: 25%;
+        height: 40px;
+        text-align: center;
+        background: black;
+    } li a {
+        color: white;
+		text-decoration: none;
+		display: block;
+		width: 100%;
+		height: 100%;
+    } li:hover, a li:hover {
+        background: rgba(169,225,245,0.50);
+	} audio {
+		display: block;
+		margin: 0 auto;
+	} iframe {
+		width: 960px;
+		height: 540px;
+		display: block;
+		margin: 36px auto;
+		border: 1px solid black;
+	} video {
+		display: block;
+		width: 100%;
+		height: auto;
+		opacity: 1;
+	} h2 {
+        text-align: center;
+        font-weight: normal;
+		color: white;
+		font: 24pt/1.2em "Minecrafter";
+		padding-top: 24px;
+		text-shadow: -3px -3px 0 #000,  
+         0px -3px 0 #000,  
+         3px -3px 0 #000,  
+         3px  0px 0 #000,  
+         3px  3px 0 #000,  
+         0px  3px 0 #000,  
+        -3px  3px 0 #000,  
+        -3px  0px 0 #000;
+    } form {
+        width: 600px;
+        min-height: 600px;
+        padding: 24px;
+        margin: 36px auto;
+        font: 12pt/1.5em Roboto;
+		color: white;
+    } fieldset {
+        margin-top: 18px;
+		padding: 6px;
+    } #personal input, #submit {
+        width: 100%;
+        height: 24px;
+        margin-bottom: 12px;
+	} input[type="text"] {
+		width: 98%;
+		font: 12pt/1.4em Roboto;
+	} select {
+		width: 50%;
+		font: 12pt/1.4em Roboto;
+		padding: 2px 4px;
+	} textarea {
+		width: 98%;
+		font: 12pt/1.4em Roboto;
+	} input[type="submit"] {
+		width: 100px;
+		height: 40px;
+		background: mediumpurple;
+		display: block;
+		margin: 0 auto;
+		font: 12pt Roboto;
+		color: white;
+		border: 2px black;
+		border-radius: 8px;
+	} @media screen and (max-width: 750px) {
+      #page {
+            width: 100%;
+            max-width: 100%;
+            min-height: 100vh;
+            margin: 0 auto;
+	} header {
+            padding: 36px 20px;
+            background-size: cover;
+            background-position: center;
+	} form {
+		width: 90%;
+		min-height: auto;
+		margin: 24px auto;
+		padding: 20px;
+	} h2 {
+		font-size: 24pt;
+	} iframe {
+		width: 95%
+		height: auto;
+	}
+}
+</style>
+</head>
+<body>
+    <div id="page">
+      <video autoplay muted>
+		  <source src="waneella-lull.mp4" type="video/mp4" />
+		</video>
+		<ul>
+            <li><a href="AboutMe.html">About Me</a></li>
+			<li><a href="Portfolio.html">Portfolio</a></li>
+			<li><a href="Contact.html">Contact</a></li>
+			<li><a href="Misc.html">Misc. Work</a></li>
+        </ul>
+  <form action="#" method="post">
+    <h2>ContAct Me</h2><br/>
+	<label>Name</label><br/>
+	<input type="text" name="first-name" /><br/><br/>
+	<label>Email</label><br/>
+	<input type="text" name="last-name" /><br/>
+	
+	<fieldset>
+	<legend>- Preferred Language -</legend>
+	<input type="radio" name="language" /><label> English</label><br/>
+	<input type="radio" name="language" /><label> Nederlands</label><br/>
+	<input type="radio" name="language" /><label> Deutsch</label><br/>
+	</fieldset>
+
+	<fieldset>
+	<legend>- Services Desired -</legend>
+	<input type="checkbox"><label> Branding</label><br/>
+	<input type="checkbox"><label> Stream Assets</label><br/>
+	<input type="checkbox"><label> Apparel / Merch</label><br/>
+	<input type="checkbox"><label> Events</label><br/>
+	</fieldset><br/>
+
+	<label>Short Brief</label><br/>
+	<textarea></textarea><br/><br/>
+	
+	<input type="submit" value="Submit" />
+    </form>
+</div>
+</body>
+</html>
